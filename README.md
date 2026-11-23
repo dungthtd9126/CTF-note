@@ -5,6 +5,7 @@
 df -h
 ```
 ## File structure
+> Full-size (included vtable): 0xe0
 ```c
 struct _IO_FILE_complete
 {
