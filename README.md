@@ -4,6 +4,29 @@
 ```
 df -h
 ```
+## Setcontext general register & offets
+```c
+Register    Hex Offset
+────────    ──────────
+R8          0x28
+R9          0x30
+R10         0x38
+R11         0x40
+R12         0x48
+R13         0x50
+R14         0x58
+R15         0x60
+RDI         0x68
+RSI         0x70
+RBP         0x78
+RBX         0x80
+RDX         0x88
+RAX         0x90
+RCX         0x98
+RSP         0xA0
+RIP         0xA8
+```
+
 ## File structure
 > Full-size (included vtable): 0xe0
 ```c
