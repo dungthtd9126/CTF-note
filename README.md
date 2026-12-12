@@ -1,5 +1,8 @@
 # CTF-note
 
+## Syscall ; ret
+You should check `__GI___lll_lock_wake+21` for this gadget
+
 ## See disk space usage
 ```
 df -h
