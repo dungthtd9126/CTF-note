@@ -1,7 +1,9 @@
-# CTF-note
+﻿# CTF-note
 
 ## Syscall ; ret
 You should check `__GI___lll_lock_wake+21` for this gadget
+
+Another useful gadget is:
 
 ## See disk space usage
 ```
@@ -198,3 +200,4 @@ docker system prune -a --volumes
 ```
 # Visual studio code note
 `Ctrl+shift+f`: Find specified keywords inside opened folder
+
